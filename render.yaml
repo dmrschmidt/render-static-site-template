@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: render-static-site-template
+    env: static
+    staticPublishPath: .
